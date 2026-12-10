@@ -132,12 +132,11 @@ Chosen: field resolvers, SQL aggregates, request-scoped memoization and batched
 bounded history reads ([resolvers](src/read/wallet-fields.resolver.ts),
 [read service](src/read/wallet-read.service.ts)).
 
-The README query without transactions executes three SQL statements for one
-user: exact user lookup, account balance/available aggregation, and monthly
-aggregation. It does not retrieve every historical row into application memory.
-Selecting only a user's name executes only the lookup. Selecting transactions
-with the same arguments across accounts adds one lateral batch query with a
-per-account limit, rather than one query per account. Different history argument
+The wallet summary uses three SQL statements per user for the user lookup,
+account balances and monthly totals. Selecting only a user's name takes one
+lookup. The query captured in the README also requests transaction history
+with the same limit across accounts. This adds one lateral batch query and
+brings the total to four statements per user. Different history argument
 sets require separate batches. The memoization exists only within the GraphQL
 request and is not a cross-replica balance cache.
 

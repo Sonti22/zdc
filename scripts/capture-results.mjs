@@ -5,7 +5,10 @@ const token = process.env.API_TOKEN ?? 'wallet-local-demo-token-change-me';
 export const query = `query Wallet($name: String!) {
   user(name: $name) {
     name
-    accounts { id name currency balance available }
+    accounts {
+      id name currency balance available
+      transactions(limit: 100) { createdAt amount }
+    }
     monthlyStats { month currency income expense incomeCount expenseCount }
   }
 }`;

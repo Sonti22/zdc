@@ -9,28 +9,203 @@
             "name": "USD account #101",
             "currency": "USD",
             "balance": "5723.68",
-            "available": "5423.68"
+            "available": "5423.68",
+            "transactions": [
+              {
+                "createdAt": "2025-12-15T09:00:00.000Z",
+                "amount": "2500.10"
+              },
+              {
+                "createdAt": "2026-01-02T10:00:00.000Z",
+                "amount": "0.10"
+              },
+              {
+                "createdAt": "2026-01-02T10:05:00.000Z",
+                "amount": "0.20"
+              },
+              {
+                "createdAt": "2026-01-05T18:00:00.000Z",
+                "amount": "45.67"
+              },
+              {
+                "createdAt": "2026-01-06T03:00:00.000Z",
+                "amount": "45.67"
+              },
+              {
+                "createdAt": "2026-01-10T12:00:00.000Z",
+                "amount": "1000.00"
+              },
+              {
+                "createdAt": "2026-01-15T09:00:00.000Z",
+                "amount": "2500.10"
+              },
+              {
+                "createdAt": "2026-01-20T14:00:00.000Z",
+                "amount": "199.99"
+              },
+              {
+                "createdAt": "2026-01-25T11:00:00.000Z",
+                "amount": "50.00"
+              },
+              {
+                "createdAt": "2026-01-31T23:59:59.999Z",
+                "amount": "20.00"
+              },
+              {
+                "createdAt": "2026-02-01T04:30:00.000Z",
+                "amount": "12.34"
+              },
+              {
+                "createdAt": "2026-02-01T00:00:00.000Z",
+                "amount": "0.30"
+              },
+              {
+                "createdAt": "2026-02-03T11:00:00.000Z",
+                "amount": "49.99"
+              },
+              {
+                "createdAt": "2026-02-10T10:00:00.000Z",
+                "amount": "33.33"
+              },
+              {
+                "createdAt": "2026-02-11T10:00:00.000Z",
+                "amount": "33.33"
+              },
+              {
+                "createdAt": "2026-02-12T10:00:00.000Z",
+                "amount": "33.33"
+              },
+              {
+                "createdAt": "2026-02-14T10:00:00.000Z",
+                "amount": "150.00"
+              },
+              {
+                "createdAt": "2026-02-15T10:00:00.000Z",
+                "amount": "75.25"
+              },
+              {
+                "createdAt": "2026-02-20T12:00:00.000Z",
+                "amount": "1100.00"
+              },
+              {
+                "createdAt": "2026-02-28T22:00:00.000Z",
+                "amount": "100.00"
+              },
+              {
+                "createdAt": "2026-03-05T10:00:00.000Z",
+                "amount": "300.00"
+              },
+              {
+                "createdAt": "2026-03-06T10:00:00.000Z",
+                "amount": "80.00"
+              },
+              {
+                "createdAt": "2026-03-07T10:00:00.000Z",
+                "amount": "64.50"
+              },
+              {
+                "createdAt": "2026-03-08T10:00:00.000Z",
+                "amount": "25.00"
+              },
+              {
+                "createdAt": "2026-03-09T10:00:00.000Z",
+                "amount": "25.00"
+              },
+              {
+                "createdAt": "2026-03-10T10:00:00.000Z",
+                "amount": "1000.00"
+              },
+              {
+                "createdAt": "2026-03-12T09:00:00.000Z",
+                "amount": "2500.10"
+              },
+              {
+                "createdAt": "2026-12-01T08:00:00.000Z",
+                "amount": "9.97"
+              },
+              {
+                "createdAt": "2026-03-20T12:00:00.000Z",
+                "amount": "500.00"
+              },
+              {
+                "createdAt": "2026-04-01T12:00:00.000Z",
+                "amount": "200.00"
+              }
+            ]
           },
           {
             "id": 102,
             "name": "USD account #102",
             "currency": "USD",
             "balance": "501.23",
-            "available": "301.23"
+            "available": "301.23",
+            "transactions": [
+              {
+                "createdAt": "2026-01-10T12:00:00.000Z",
+                "amount": "1000.00"
+              },
+              {
+                "createdAt": "2026-02-01T00:00:01.000Z",
+                "amount": "1.23"
+              },
+              {
+                "createdAt": "2026-03-20T12:00:00.000Z",
+                "amount": "500.00"
+              },
+              {
+                "createdAt": "2026-04-01T12:00:00.000Z",
+                "amount": "200.00"
+              }
+            ]
           },
           {
             "id": 103,
             "name": "EUR account #103",
             "currency": "EUR",
             "balance": "972.62",
-            "available": "972.62"
+            "available": "972.62",
+            "transactions": [
+              {
+                "createdAt": "2026-02-20T12:00:00.000Z",
+                "amount": "1012.00"
+              },
+              {
+                "createdAt": "2026-02-22T10:00:00.000Z",
+                "amount": "19.99"
+              },
+              {
+                "createdAt": "2026-02-23T10:00:00.000Z",
+                "amount": "19.99"
+              },
+              {
+                "createdAt": "2026-02-24T10:00:00.000Z",
+                "amount": "19.99"
+              },
+              {
+                "createdAt": "2026-03-03T10:00:00.000Z",
+                "amount": "19.99"
+              },
+              {
+                "createdAt": "2026-03-25T10:00:00.000Z",
+                "amount": "0.70"
+              },
+              {
+                "createdAt": "2026-03-26T10:00:00.000Z",
+                "amount": "0.10"
+              },
+              {
+                "createdAt": "2026-04-02T10:00:00.000Z",
+                "amount": "500.00"
+              }
+            ]
           },
           {
             "id": 104,
             "name": "GBP account #104",
             "currency": "GBP",
             "balance": "0.00",
-            "available": "0.00"
+            "available": "0.00",
+            "transactions": []
           }
         ],
         "monthlyStats": [
@@ -104,21 +279,123 @@
             "name": "USD account #201",
             "currency": "USD",
             "balance": "620.57",
-            "available": "560.57"
+            "available": "560.57",
+            "transactions": [
+              {
+                "createdAt": "2026-02-14T10:00:00.000Z",
+                "amount": "150.00"
+              },
+              {
+                "createdAt": "2026-02-15T10:00:00.000Z",
+                "amount": "75.25"
+              },
+              {
+                "createdAt": "2026-01-15T09:00:00.000Z",
+                "amount": "1800.00"
+              },
+              {
+                "createdAt": "2026-01-20T10:00:00.000Z",
+                "amount": "250.00"
+              },
+              {
+                "createdAt": "2026-02-02T10:00:00.000Z",
+                "amount": "125.00"
+              },
+              {
+                "createdAt": "2026-02-18T12:00:00.000Z",
+                "amount": "500.00"
+              },
+              {
+                "createdAt": "2026-03-01T07:59:59.999Z",
+                "amount": "88.88"
+              },
+              {
+                "createdAt": "2026-03-10T10:00:00.000Z",
+                "amount": "400.00"
+              },
+              {
+                "createdAt": "2026-03-15T10:00:00.000Z",
+                "amount": "0.10"
+              },
+              {
+                "createdAt": "2026-03-16T10:00:00.000Z",
+                "amount": "0.10"
+              },
+              {
+                "createdAt": "2026-03-17T10:00:00.000Z",
+                "amount": "0.10"
+              },
+              {
+                "createdAt": "2026-03-18T10:00:00.000Z",
+                "amount": "60.00"
+              },
+              {
+                "createdAt": "2026-03-19T10:00:00.000Z",
+                "amount": "10.00"
+              },
+              {
+                "createdAt": "2026-04-05T10:00:00.000Z",
+                "amount": "400.00"
+              },
+              {
+                "createdAt": "2026-04-20T10:00:00.000Z",
+                "amount": "400.00"
+              }
+            ]
           },
           {
             "id": 202,
             "name": "EUR account #202",
             "currency": "EUR",
             "balance": "309.40",
-            "available": "309.40"
+            "available": "309.40",
+            "transactions": [
+              {
+                "createdAt": "2026-03-25T10:00:00.000Z",
+                "amount": "0.70"
+              },
+              {
+                "createdAt": "2026-03-26T10:00:00.000Z",
+                "amount": "0.10"
+              },
+              {
+                "createdAt": "2026-02-18T12:00:00.000Z",
+                "amount": "460.00"
+              },
+              {
+                "createdAt": "2026-02-19T10:00:00.000Z",
+                "amount": "200.00"
+              },
+              {
+                "createdAt": "2026-03-01T10:00:00.000Z",
+                "amount": "50.00"
+              }
+            ]
           },
           {
             "id": 203,
             "name": "EUR account #203",
             "currency": "EUR",
             "balance": "150.00",
-            "available": "116.67"
+            "available": "116.67",
+            "transactions": [
+              {
+                "createdAt": "2026-02-19T10:00:00.000Z",
+                "amount": "200.00"
+              },
+              {
+                "createdAt": "2026-03-01T10:00:00.000Z",
+                "amount": "50.00"
+              },
+              {
+                "createdAt": "2026-03-02T10:00:00.000Z",
+                "amount": "33.33"
+              },
+              {
+                "createdAt": "2026-03-04T10:00:00.000Z",
+                "amount": "100.00"
+              }
+            ]
           }
         ],
         "monthlyStats": [
@@ -184,14 +461,58 @@
             "name": "USD account #301",
             "currency": "USD",
             "balance": "1047.23",
-            "available": "1047.23"
+            "available": "1047.23",
+            "transactions": [
+              {
+                "createdAt": "2026-01-20T10:00:00.000Z",
+                "amount": "250.00"
+              },
+              {
+                "createdAt": "2026-02-02T10:00:00.000Z",
+                "amount": "125.00"
+              },
+              {
+                "createdAt": "2026-01-01T01:00:00.000Z",
+                "amount": "1000.00"
+              },
+              {
+                "createdAt": "2026-01-22T10:00:00.000Z",
+                "amount": "77.77"
+              },
+              {
+                "createdAt": "2026-02-05T10:00:00.000Z",
+                "amount": "120.00"
+              },
+              {
+                "createdAt": "2026-02-06T10:00:00.000Z",
+                "amount": "120.00"
+              },
+              {
+                "createdAt": "2026-03-02T10:00:00.000Z",
+                "amount": "120.00"
+              },
+              {
+                "createdAt": "2026-03-03T10:00:00.000Z",
+                "amount": "5000.00"
+              }
+            ]
           },
           {
             "id": 302,
             "name": "GBP account #302",
             "currency": "GBP",
             "balance": "0.00",
-            "available": "0.00"
+            "available": "0.00",
+            "transactions": [
+              {
+                "createdAt": "2026-03-04T10:00:00.000Z",
+                "amount": "300.00"
+              },
+              {
+                "createdAt": "2026-03-05T10:00:00.000Z",
+                "amount": "300.00"
+              }
+            ]
           }
         ],
         "monthlyStats": [
