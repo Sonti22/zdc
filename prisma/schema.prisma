@@ -1,6 +1,7 @@
 generator client {
-  provider = "prisma-client"
-  output   = "../src/generated/prisma"
+  provider            = "prisma-client"
+  output              = "../src/generated/prisma"
+  importFileExtension = "js"
 }
 
 datasource db {
@@ -9,7 +10,7 @@ datasource db {
 
 model User {
   id       Int       @id @default(autoincrement())
-  name     String
+  name     String    @unique
   accounts Account[]
 
   @@map("users")
@@ -17,6 +18,7 @@ model User {
 
 model Account {
   id       Int           @id @default(autoincrement())
+  name     String
   userId   Int           @map("user_id")
   currency String        @db.Char(3)
   user     User          @relation(fields: [userId], references: [id])
@@ -27,18 +29,23 @@ model Account {
 }
 
 model Transaction {
-  id            Int               @id @default(autoincrement())
-  accountFromId Int?              @map("account_from")
-  accountToId   Int?              @map("account_to")
-  amount        Float
-  status        TransactionStatus
-  parentId      Int?              @map("parent_id")
-  createdAt     DateTime          @map("created_at") @db.Timestamptz(3)
-  accountFrom   Account?          @relation("from", fields: [accountFromId], references: [id])
-  accountTo     Account?          @relation("to", fields: [accountToId], references: [id])
-  parent        Transaction?      @relation("parent", fields: [parentId], references: [id])
-  children      Transaction[]     @relation("parent")
+  id             Int               @id @default(autoincrement())
+  accountFromId  Int?              @map("account_from")
+  accountToId    Int?              @map("account_to")
+  amount         Decimal           @db.Decimal(20, 2)
+  status         TransactionStatus
+  parentId       Int?              @map("parent_id")
+  createdAt      DateTime          @map("created_at") @db.Timestamptz(3)
+  idempotencyKey String?           @unique @map("idempotency_key")
+  requestHash    String?           @map("request_hash") @db.Char(64)
+  accountFrom    Account?          @relation("from", fields: [accountFromId], references: [id])
+  accountTo      Account?          @relation("to", fields: [accountToId], references: [id])
+  parent         Transaction?      @relation("parent", fields: [parentId], references: [id])
+  children       Transaction[]     @relation("parent")
 
+  @@index([accountFromId, createdAt])
+  @@index([accountToId, createdAt])
+  @@index([parentId])
   @@map("transactions")
 }
 

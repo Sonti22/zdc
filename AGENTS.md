@@ -8,6 +8,7 @@ wrote a given part.
 
 - TypeScript strict mode, no `any`.
 - Code, comments and docs in English.
-- `npm run lint` and `npm test` must pass before a commit.
+- `npm run lint`, `npm run build`, and the two-replica `make test` integration
+  suite must pass before a commit. A host-only `npm test` skip is not evidence.
 - Design decisions are logged in `DECISIONS.md` following the `decisions`
-  skill; the rationale in it belongs to the owner.
+  skill; attribute technical rationale and delegated work accurately.

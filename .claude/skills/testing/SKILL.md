@@ -1,12 +1,11 @@
 ---
 name: testing
-description: Testing conventions for this project (Jest). Use when writing or changing unit or e2e tests, spec files, mocks, or test configuration.
+description: Wallet verification.
 ---
-
 # Testing
-
-- Specs live only in the `tests/` directory, mirroring the source tree
-  (`tests/wallet/transfer.service.spec.ts`), never next to the code: one
-  folder shows at a glance which modules are covered.
-- Point Jest at it: `"rootDir": "."` and `"roots": ["<rootDir>/tests"]` in
-  the `jest` section of `package.json`.
+Tests live under tests/. Use the Node test runner to exercise the real GraphQL
+API and PostgreSQL without a second test framework. Integration checks must use
+a disposable Compose project and directly address both app replicas. Cover exact
+money, holds, UTC month boundaries, atomic transfers, competing withdrawals,
+idempotent retries and invalid input. Do not represent skipped tests as executed.
+Lint and build must pass before commit. Never use a real customer database.

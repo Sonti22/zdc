@@ -1,0 +1,217 @@
+{
+  "Alice": {
+    "id": 1,
+    "name": "Alice",
+    "accounts": [
+      {
+        "id": 101,
+        "name": "USD account #101",
+        "currency": "USD",
+        "balance": "5723.68",
+        "available": "5423.68"
+      },
+      {
+        "id": 102,
+        "name": "USD account #102",
+        "currency": "USD",
+        "balance": "501.23",
+        "available": "301.23"
+      },
+      {
+        "id": 103,
+        "name": "EUR account #103",
+        "currency": "EUR",
+        "balance": "972.62",
+        "available": "972.62"
+      },
+      {
+        "id": 104,
+        "name": "GBP account #104",
+        "currency": "GBP",
+        "balance": "0.00",
+        "available": "0.00"
+      }
+    ],
+    "monthlyStats": [
+      {
+        "month": "2025-12",
+        "currency": "USD",
+        "income": "2500.10",
+        "expense": "0.00",
+        "incomeCount": 1,
+        "expenseCount": 0
+      },
+      {
+        "month": "2026-01",
+        "currency": "USD",
+        "income": "2550.40",
+        "expense": "265.66",
+        "incomeCount": 4,
+        "expenseCount": 3
+      },
+      {
+        "month": "2026-02",
+        "currency": "EUR",
+        "income": "1012.00",
+        "expense": "59.97",
+        "incomeCount": 1,
+        "expenseCount": 3
+      },
+      {
+        "month": "2026-02",
+        "currency": "USD",
+        "income": "226.77",
+        "expense": "1212.33",
+        "incomeCount": 5,
+        "expenseCount": 5
+      },
+      {
+        "month": "2026-03",
+        "currency": "EUR",
+        "income": "20.69",
+        "expense": "0.10",
+        "incomeCount": 2,
+        "expenseCount": 1
+      },
+      {
+        "month": "2026-03",
+        "currency": "USD",
+        "income": "2500.10",
+        "expense": "64.50",
+        "incomeCount": 1,
+        "expenseCount": 1
+      },
+      {
+        "month": "2026-12",
+        "currency": "USD",
+        "income": "0.00",
+        "expense": "9.97",
+        "incomeCount": 0,
+        "expenseCount": 1
+      }
+    ]
+  },
+  "Bob": {
+    "id": 2,
+    "name": "Bob",
+    "accounts": [
+      {
+        "id": 201,
+        "name": "USD account #201",
+        "currency": "USD",
+        "balance": "620.57",
+        "available": "560.57"
+      },
+      {
+        "id": 202,
+        "name": "EUR account #202",
+        "currency": "EUR",
+        "balance": "309.40",
+        "available": "309.40"
+      },
+      {
+        "id": 203,
+        "name": "EUR account #203",
+        "currency": "EUR",
+        "balance": "150.00",
+        "available": "116.67"
+      }
+    ],
+    "monthlyStats": [
+      {
+        "month": "2026-01",
+        "currency": "USD",
+        "income": "1800.00",
+        "expense": "250.00",
+        "incomeCount": 1,
+        "expenseCount": 1
+      },
+      {
+        "month": "2026-02",
+        "currency": "EUR",
+        "income": "460.00",
+        "expense": "0.00",
+        "incomeCount": 1,
+        "expenseCount": 0
+      },
+      {
+        "month": "2026-02",
+        "currency": "USD",
+        "income": "125.00",
+        "expense": "575.25",
+        "incomeCount": 1,
+        "expenseCount": 2
+      },
+      {
+        "month": "2026-03",
+        "currency": "EUR",
+        "income": "0.10",
+        "expense": "0.70",
+        "incomeCount": 1,
+        "expenseCount": 1
+      },
+      {
+        "month": "2026-03",
+        "currency": "USD",
+        "income": "10.00",
+        "expense": "489.18",
+        "incomeCount": 1,
+        "expenseCount": 5
+      },
+      {
+        "month": "2026-04",
+        "currency": "USD",
+        "income": "400.00",
+        "expense": "400.00",
+        "incomeCount": 1,
+        "expenseCount": 1
+      }
+    ]
+  },
+  "Charlie": {
+    "id": 3,
+    "name": "Charlie",
+    "accounts": [
+      {
+        "id": 301,
+        "name": "USD account #301",
+        "currency": "USD",
+        "balance": "1047.23",
+        "available": "1047.23"
+      },
+      {
+        "id": 302,
+        "name": "GBP account #302",
+        "currency": "GBP",
+        "balance": "0.00",
+        "available": "0.00"
+      }
+    ],
+    "monthlyStats": [
+      {
+        "month": "2026-01",
+        "currency": "USD",
+        "income": "1250.00",
+        "expense": "77.77",
+        "incomeCount": 2,
+        "expenseCount": 1
+      },
+      {
+        "month": "2026-02",
+        "currency": "USD",
+        "income": "0.00",
+        "expense": "245.00",
+        "incomeCount": 0,
+        "expenseCount": 2
+      },
+      {
+        "month": "2026-03",
+        "currency": "USD",
+        "income": "120.00",
+        "expense": "0.00",
+        "incomeCount": 1,
+        "expenseCount": 0
+      }
+    ]
+  }
+}
