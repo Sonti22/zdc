@@ -1,0 +1,11 @@
+.git
+.env
+node_modules
+dist
+coverage
+src/generated
+*.tsbuildinfo
+.DS_Store
+.claude
+outputs
+work

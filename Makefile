@@ -1,60 +1,19 @@
-###############################
-# Common defaults/definitions #
-###############################
+.PHONY: up down logs test clean
 
-# Checks two given strings for equality.
-eq = $(if $(or $(1),$(2)),$(and $(findstring $(1),$(2)),\
-                                $(findstring $(2),$(1))),1)
+up:
+	docker compose up --build -d --wait
 
+down:
+	docker compose down
 
-
-
-###########
-# Aliases #
-###########
-
-down: docker.down
-
-
-up: docker.up
-
-
-
-
-###################
-# Docker commands #
-###################
-
-# Stop Docker Compose environment and remove all related containers.
-#
-# Usage:
-#	make docker.down
-
-docker.down:
-	-docker compose down --rmi=local -v
-
-
-# Run Docker Compose environment.
-#
-# Usage:
-#	make docker.up [( [background=no]
-#	                | background=yes [log=(no|yes)] )]
-
-docker.up: docker.down
-	docker compose up --build \
-		$(if $(call eq,$(background),yes),-d,--abort-on-container-exit)
-ifeq ($(background),yes)
-ifeq ($(log),yes)
+logs:
 	docker compose logs -f
-endif
-endif
 
+# A separate Compose project and volume prevent tests from altering demo data.
+test:
+	WALLET_PORT=0 docker compose -p wallet319-test up --build -d --wait db migrate app nginx
+	WALLET_PORT=0 docker compose -p wallet319-test --profile test run --build --rm test
 
-
-
-##################
-# .PHONY section #
-##################
-
-.PHONY: down up \
-        docker.down docker.up
+# Explicit destructive cleanup; never part of up/down.
+clean:
+	docker compose down --volumes
